@@ -1,0 +1,11 @@
+name: matrix_engine
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy
+  - pip
+  - pip:
+    - streamlit
+    - plotly
